@@ -1,10 +1,10 @@
 # reviewer2 — Agent Skill
 
-> Ported over from [ChicagoHAI/OpenAIReview](https://github.com/ChicagoHAI/OpenAIReview), developed by [Chao-Chun (Joe) Hsu](https://chaochunhsu.github.io/).
-
 A deep paper-review skill for AI coding agents (Claude Code, Cursor, Codex, and others) — the companion skill to [harrywang/reviewer2](https://github.com/harrywang/reviewer2), the reviewer #2 every paper deserves.
 
 It runs a multi-agent review pipeline — one sub-agent per paper section plus cross-cutting agents (claims-vs-evidence, numerical consistency, fairness of comparisons) — and produces severity-tiered findings (major / moderate / minor) with quotes anchored to the paper text.
+
+> Ported over from [ChicagoHAI/OpenAIReview](https://github.com/ChicagoHAI/OpenAIReview), developed by [Chao-Chun (Joe) Hsu](https://chaochunhsu.github.io/).
 
 ## Install
 
